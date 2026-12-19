@@ -1,0 +1,4 @@
+.env
+*.archive
+node_modules/
+
